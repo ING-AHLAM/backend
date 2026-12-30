@@ -1,0 +1,13 @@
+.git
+.gitignore
+.dockerignore
+Dockerfile
+Jenkinsfile
+README.md
+target
+.env
+.env.*
+*.log
+.idea
+.vscode
+.mvn
